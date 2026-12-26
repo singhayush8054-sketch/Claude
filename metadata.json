@@ -1,0 +1,6 @@
+{
+  "name": "Delegate Studio",
+  "description": "Interactive project planning and human-AI delegation workshop with conversational vision coaching, task-by-task delegation analysis, and saved blueprints for future Description, Discernment, and Diligence practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
